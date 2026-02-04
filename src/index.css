@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smart E-Waste Bin System - Eco-Friendly Design System */
+
+@layer base {
+  :root {
+    /* Core eco-friendly palette */
+    --background: 150 20% 98%;
+    --foreground: 160 30% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 30% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 30% 10%;
+
+    /* Primary: Fresh Emerald Green */
+    --primary: 152 60% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Deep Teal (Trust) */
+    --secondary: 175 50% 30%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted: Sage tones */
+    --muted: 150 15% 92%;
+    --muted-foreground: 160 15% 40%;
+
+    /* Accent: Warm Amber (Rewards) */
+    --accent: 38 90% 55%;
+    --accent-foreground: 30 50% 15%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 20% 88%;
+    --input: 150 20% 88%;
+    --ring: 152 60% 40%;
+
+    --radius: 0.75rem;
+
+    /* Extended palette for e-waste categories */
+    --eco-leaf: 142 70% 45%;
+    --eco-water: 195 80% 50%;
+    --eco-earth: 30 50% 45%;
+    --eco-energy: 48 95% 55%;
+    
+    /* Reward colors */
+    --reward-gold: 45 93% 47%;
+    --reward-bronze: 30 60% 50%;
+    --reward-silver: 210 10% 70%;
+    
+    /* Status colors */
+    --status-success: 142 70% 45%;
+    --status-warning: 38 92% 50%;
+    --status-error: 0 72% 51%;
+    --status-info: 195 80% 50%;
+
+    /* Gradients */
+    --gradient-eco: linear-gradient(135deg, hsl(152, 60%, 40%) 0%, hsl(175, 50%, 35%) 100%);
+    --gradient-reward: linear-gradient(135deg, hsl(45, 93%, 47%) 0%, hsl(38, 90%, 55%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(150, 20%, 98%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(152, 60%, 95%) 0%, hsl(175, 50%, 92%) 50%, hsl(150, 20%, 98%) 100%);
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(160 30% 10% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(160 30% 10% / 0.1), 0 2px 4px -2px hsl(160 30% 10% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(160 30% 10% / 0.1), 0 4px 6px -4px hsl(160 30% 10% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(160 30% 10% / 0.1), 0 8px 10px -6px hsl(160 30% 10% / 0.1);
+    --shadow-eco: 0 10px 40px -10px hsl(152 60% 40% / 0.3);
+    --shadow-reward: 0 10px 40px -10px hsl(45 93% 47% / 0.4);
+    
+    /* Glass effect */
+    --glass-bg: hsl(0 0% 100% / 0.8);
+    --glass-border: hsl(0 0% 100% / 0.5);
+
+    /* Sidebar */
+    --sidebar-background: 150 20% 98%;
+    --sidebar-foreground: 160 30% 10%;
+    --sidebar-primary: 152 60% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 15% 92%;
+    --sidebar-accent-foreground: 160 30% 10%;
+    --sidebar-border: 150 20% 88%;
+    --sidebar-ring: 152 60% 40%;
+  }
+
+  .dark {
+    --background: 160 30% 8%;
+    --foreground: 150 20% 95%;
+
+    --card: 160 25% 12%;
+    --card-foreground: 150 20% 95%;
+
+    --popover: 160 25% 12%;
+    --popover-foreground: 150 20% 95%;
+
+    --primary: 152 55% 50%;
+    --primary-foreground: 160 30% 8%;
+
+    --secondary: 175 45% 40%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 160 20% 18%;
+    --muted-foreground: 150 15% 60%;
+
+    --accent: 38 85% 60%;
+    --accent-foreground: 30 50% 10%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 160 20% 20%;
+    --input: 160 20% 20%;
+    --ring: 152 55% 50%;
+
+    --gradient-eco: linear-gradient(135deg, hsl(152, 55%, 35%) 0%, hsl(175, 45%, 30%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(160, 30%, 10%) 0%, hsl(175, 25%, 12%) 50%, hsl(160, 25%, 8%) 100%);
+    
+    --glass-bg: hsl(160 25% 12% / 0.8);
+    --glass-border: hsl(160 20% 20% / 0.5);
+
+    --sidebar-background: 160 25% 10%;
+    --sidebar-foreground: 150 20% 95%;
+    --sidebar-primary: 152 55% 50%;
+    --sidebar-primary-foreground: 160 30% 8%;
+    --sidebar-accent: 160 20% 18%;
+    --sidebar-accent-foreground: 150 20% 95%;
+    --sidebar-border: 160 20% 20%;
+    --sidebar-ring: 152 55% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .eco-gradient {
+    background: var(--gradient-eco);
+  }
+  
+  .reward-gradient {
+    background: var(--gradient-reward);
+  }
+  
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+  
+  .glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+  }
+  
+  .shadow-eco {
+    box-shadow: var(--shadow-eco);
+  }
+  
+  .shadow-reward {
+    box-shadow: var(--shadow-reward);
+  }
+
+  .eco-text-gradient {
+    background: var(--gradient-eco);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .reward-text-gradient {
+    background: var(--gradient-reward);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+@layer utilities {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 3s ease-in-out infinite;
+  }
+
+  .animate-scan {
+    animation: scan 2s ease-in-out infinite;
+  }
+
+  .animate-celebrate {
+    animation: celebrate 0.6s ease-out;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes scan {
+  0%, 100% { opacity: 0.3; transform: scaleY(1); }
+  50% { opacity: 1; transform: scaleY(1.02); }
+}
+
+@keyframes celebrate {
+  0% { transform: scale(0.8); opacity: 0; }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
