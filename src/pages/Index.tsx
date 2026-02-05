@@ -109,7 +109,7 @@ const Index = () => {
               <span className="font-bold text-lg eco-text-gradient">EcoRecycle</span>
             </div>
             <p className="text-sm text-muted-foreground">
-              © 2024 EcoRecycle. Making e-waste recycling simple and rewarding.
+              © 2026 EcoRecycle. Making e-waste recycling simple and rewarding.
             </p>
             <div className="flex gap-4 text-sm text-muted-foreground">
               <a href="#" className="hover:text-foreground transition-colors">Privacy</a>
